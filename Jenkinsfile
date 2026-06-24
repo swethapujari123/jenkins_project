@@ -15,7 +15,7 @@ echo "this is 2 stage"
 
 stage ("stage 3"){
 steps {
-echo "this is 3 stage"
+echo "this is 3 stage swetha"
 }
 }
 }
